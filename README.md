@@ -8,7 +8,7 @@ I enjoy turning ideas into useful digital experiences, building for the web, and
 
 [![GitHub](https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=FFD600)](https://github.com/thanishkaykb)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-FFD600?style=for-the-badge&logo=linkedin&logoColor=101010)](https://www.linkedin.com/in/thanishka-yogesh/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FFFFFF?style=for-the-badge&logo=vercel&logoColor=101010)](https://thanishka-yogesh-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FFFFFF?style=for-the-badge&logo=vercel&logoColor=101010)]( https://thethanishkayogesh.vercel.app/)
 
 </div>
 
